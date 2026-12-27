@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Strata workbench",
+    "description": "Check and connect a trusted local service here or in Strata in the sidebar. Manage a portable installation to launch converted Qwen4 models, tune settings and view logs, or enter the port of a running OpenAI-compatible service. Optionally list discovered models in DSH without changing the default. No engine installation or model downloads."
+  }
+}

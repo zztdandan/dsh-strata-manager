@@ -1,0 +1,21 @@
+{
+  "name": "dsh-strata-manager",
+  "version": "2.0.0-rc.4",
+  "repository": "github:zztdandan/dsh-strata-manager",
+  "description": "Manage a compatible local Strata runtime or discover models served on localhost from DeepSeek Harness.",
+  "type": "module",
+  "engines": { "dsh": "^0.3.0-rc.4 || 0.4.0-rc.1" },
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "bridge.js", "discovery.js", "provider.js", "monitor.js", "request-telemetry.js", "client.js", "adapter/manage.py", "adapter/options.py", "adapter/worker.py", "adapter/sampling.py", "cordis.patch.yml", "locale/*.json", "icon.svg", "skills/strata-tuning/SKILL.md", "README.md"],
+  "scripts": { "test": "node --test" },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": { "platform": "web", "immediately": true, "inject": ["slots", "locale"] }
+  }
+}

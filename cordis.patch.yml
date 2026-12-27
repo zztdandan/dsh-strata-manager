@@ -1,0 +1,4 @@
+- insert:
+    - id: strata-manager
+      name: dsh-strata-manager
+      config: {}
